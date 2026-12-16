@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineCheck - Movie List Checker</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.10.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.10.2/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <div class="title">CineCheck</div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="element-checker.html" class="active">Movie List Checker</a>
+        <a href="movie-library.html">Movie Library</a>
+        <a href="meet-the-creator.html">Meet the Creator</a>
+    </div>
+</nav>
+
+<main>
+    <p class="label">Skills Test</p>
+    <h1>Movie List Checker</h1>
+    <div class="form">
+        <label for="title">Movie Title</label>
+        <input type="text" id="title" placeholder="e.g. Avengers Endgame">
+        <button type="button" py-click="find_movie">Search</button>
+    </div>
+    <div id="result">Enter a movie title to check the CineCheck list.</div>
+</main>
+
+<footer>CineCheck &middot; Second Quarter &middot; Python / PyScript</footer>
+
+<script type="py" src="ec.py"></script>
+</body>
+</html>

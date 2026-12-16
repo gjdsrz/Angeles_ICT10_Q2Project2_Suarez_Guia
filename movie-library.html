@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineCheck - Movie Library</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.10.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.10.2/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <div class="title">CineCheck</div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="element-checker.html">Movie List Checker</a>
+        <a href="movie-library.html" class="active">Movie Library</a>
+        <a href="meet-the-creator.html">Meet the Creator</a>
+    </div>
+</nav>
+
+<main class="wide">
+    <p class="label">Drill 2</p>
+    <h1>ꪮৎ Movie Library ꪮৎ</h1>
+    <p>A small collection of my favorite Marvel movies and series. Add a title to grow the library.</p>
+
+    <div class="form add">
+        <div class="row">
+            <div>
+                <label for="title">Movie title</label>
+                <input type="text" id="title">
+            </div>
+            <div>
+                <label for="year">Year</label>
+                <input type="text" id="year" maxlength="4" inputmode="numeric">
+            </div>
+        </div>
+
+        <button type="button" py-click="add_member">Add Movie</button>
+        <div id="message"></div>
+    </div>
+
+    <div id="members">
+<h3>All movies:</h3>
+        <div class="posters">
+        <div class="poster" title="Spiderman (2000)">
+            <img src="images/spiderman-2000.png" alt="Spiderman (2000)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Spiderman 2 (2004)">
+            <img src="images/spiderman-2-2004.png" alt="Spiderman 2 (2004)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Spiderman 3 (2007)">
+            <img src="images/spiderman-3-2007.png" alt="Spiderman 3 (2007)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Iron Man (2008)">
+            <img src="images/iron-man-2008.png" alt="Iron Man (2008)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Iron Man 2 (2010)">
+            <img src="images/iron-man-2-2010.png" alt="Iron Man 2 (2010)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Avengers (2012)">
+            <img src="images/avengers-2012.png" alt="Avengers (2012)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Iron Man 3 (2013)">
+            <img src="images/iron-man-3-2013.png" alt="Iron Man 3 (2013)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Avengers Age of Ultron (2015)">
+            <img src="images/avengers-age-of-ultron-2015.png" alt="Avengers Age of Ultron (2015)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Doctor Strange (2016)">
+            <img src="images/doctor-strange-2016.png" alt="Doctor Strange (2016)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Spider-Man Homecoming (2017)">
+            <img src="images/spider-man-homecoming-2017.png" alt="Spider-Man Homecoming (2017)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Avengers Infinity War (2018)">
+            <img src="images/avengers-infinity-war-2018.png" alt="Avengers Infinity War (2018)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Spiderman Far From Home (2018)">
+            <img src="images/spiderman-far-from-home-2018.png" alt="Spiderman Far From Home (2018)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Avengers Endgame (2019)">
+            <img src="images/avengers-endgame-2019.png" alt="Avengers Endgame (2019)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Spiderman No Way Home (2019)">
+            <img src="images/spiderman-no-way-home-2019.png" alt="Spiderman No Way Home (2019)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="WandaVision (2021)">
+            <img src="images/wandavision-2021.png" alt="WandaVision (2021)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    
+        <div class="poster" title="Doctor Strange Multiverse of Madness (2022)">
+            <img src="images/doctor-strange-multiverse-of-madness-2022.png" alt="Doctor Strange Multiverse of Madness (2022)" loading="lazy"
+                 onerror="this.onerror=null;this.src='images/placeholder.png'">
+            
+        </div>
+    </div>
+        <h3>Total movies: 16</h3>
+    </div>
+</main>
+
+<footer>CineCheck &middot; Second Quarter &middot; Python / PyScript</footer>
+
+<script type="py" src="sc.py"></script>
+</body>
+</html>
